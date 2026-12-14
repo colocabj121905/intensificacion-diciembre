@@ -1,15 +1,12 @@
 V · DISEÑO Y VECTORIZACIÓN DIGITAL
 Proyecto: No One Is Innocent
 
-Recursos nuevos
-1. Expediente BLACK VEIL: elemento protagonista de la investigación. Aparece en la escena BLACK VEIL.
-2. Credencial de seguridad: complemento gráfico. Aparece en Un pedido del CEO.
-3. Memoria cifrada: complemento gráfico. Aparece en La amenaza como representación de la información que Klark puede reunir; no modifica la historia ni supone que ya tiene una copia.
+En assets/recursos_facundo están los tres originales entregados por Facundo: credencial.ai, DOCUMENTACION.ai y usb.ai. Sus imágenes exportadas se muestran en el juego. Se agregó camara-seguridad.ai, creada con asistencia de IA a partir de un dibujo vectorial sencillo, junto a su SVG en img/recursos_v.
 
-Fuentes: esta carpeta contiene los tres archivos .ai editables, abiertos y guardados en Illustrator con capas nombradas para los componentes. img/recursos_v contiene los SVG empleados en el juego. En ambos formatos podés modificar formas, trazados, puntos de ancla, curvas y colores. Las exportaciones PNG se encuentran junto a estas instrucciones.
+La credencial se mueve en la escena del encargo y la memoria USB en la del testigo mediante animaciones CSS del juego. El botón Animación permite desactivarlas. Estas animaciones web no son nuevos archivos FLA ni deben presentarse como exportaciones de Adobe Animate.
 
-Referencia inicial: boceto-referencia.svg es una propuesta digital esquemática para mostrar el proceso, no un dibujo a mano. Fue generado junto con los recursos, no es evidencia de una etapa anterior realizada por el estudiante.
+Los recursos anteriores de esta carpeta se conservan como antecedentes de una propuesta previa generada con ayuda de IA. No son los tres archivos entregados por Facundo.
 
-Para la defensa: una imagen de mapa de bits se construye con píxeles y puede perder nitidez al ampliarse. Un vector usa formas y trazados definidos matemáticamente y se puede escalar sin perder nitidez en sus bordes. Abrí un SVG o AI, seleccioná una forma con Selección directa, mové un punto de ancla o cambiá el color, y explicá el uso de capas.
+Para la defensa: un mapa de bits usa píxeles; un vector usa formas y trazados que se pueden ampliar sin perder nitidez. Abrí los AI en Illustrator y verificá los trazados y su editabilidad. Explicá tus propios aportes y el uso de IA con honestidad.
 
-Autoría: los diseños SVG y su integración fueron generados con ayuda de IA a partir del repositorio. Declarar esa asistencia y especificar cualquier modificación personal que se realice. No afirmar que fueron hechos manualmente en Illustrator si no se realizó ese trabajo.
+Pendiente: cotejar la consigna original y confirmar si exige una cantidad de recursos específica o animaciones editables en FLA.

@@ -20,13 +20,13 @@ El guardado depende de ese navegador: no se comparte automáticamente con otro d
 
 Si Klark guarda los documentos y protege al testigo, puede reunir lo necesario para denunciar, siempre que sus variables también alcancen las condiciones del juego. Si entrega los documentos o pone al testigo bajo control de Veyra, cambia lo que puede lograr después.
 
-En la decisión final, una indicación muestra si las elecciones anteriores respaldan denunciar o pactar. Así el jugador ve que una elección final por sí sola no garantiza el resultado. La historia sigue teniendo escenas principales comunes: esta mejora no elimina toda la linealidad señalada por los docentes.
+En la decisión final, denunciar o pactar aparecen deshabilitados cuando no se cumplen las condiciones de las decisiones anteriores. El jugador siempre puede abandonar el caso. También puede abrir «Examinar las pruebas reunidas» en escenas clave. Así puede comprobar qué pistas reunió. La historia sigue teniendo escenas principales comunes: esta mejora no elimina toda la linealidad señalada por los docentes.
 
 ## Archivos y animaciones
 
 En assets/escenarios/editables hay cuatro archivos AI: dos azoteas y dos oficinas. En assets/animaciones están los archivos FLA. En el recorrido aparecen una secuencia de Veyra después de la tercera decisión y una de Klark después de la quinta. El juego usa versiones SVG animadas y tiene una opción para mostrar versiones estáticas.
 
-La presencia de los archivos no demuestra por sí sola que cumplan cada requisito docente: hay que abrirlos en Illustrator o Animate y verificar que sean editables y que coincidan con lo solicitado.
+Además, en assets/recursos_facundo están los tres AI que entregó Facundo y una cámara nueva creada con asistencia de IA. La credencial y el USB tienen movimiento mediante CSS en la página; no son nuevas animaciones FLA de Adobe Animate. La presencia de los archivos no demuestra por sí sola que cumplan cada requisito docente: hay que abrirlos en Illustrator o Animate y verificar que sean editables y que coincidan con lo solicitado.
 
 ## Mis aportes
 

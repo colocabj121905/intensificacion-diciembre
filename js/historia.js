@@ -45,7 +45,7 @@ const Historia = (() => {
         },
         empleado: {
             titulo: "El empleado", imagen: "empleado", lugar: "TORRE VEYRA · UNA FUENTE EN PELIGRO", personaje: "EL EMPLEADO",
-            texto: "Un empleado de la empresa se acerca a Klark. Dice tener información sobre movimientos sospechosos dentro de la organización. Advierte que Veyra podría estar involucrado.",
+            texto: "Un empleado de la empresa se acerca a Klark. Dice tener información sobre movimientos sospechosos dentro de la organización y advierte que Veyra podría estar involucrado. —No quiero una recompensa —susurra—. Solo quiero salir de la torre y que alguien sepa lo que pasó.",
             opciones: [
                 { texto: "Escuchar al empleado y buscar pruebas", cambios: { investigacion: 2, moralidad: 1 }, siguiente: "archivos" },
                 { texto: "Informar a Veyra y seguir sus órdenes", cambios: { lealtad: 1, corrupcion: 1 }, siguiente: "archivos" },
@@ -54,7 +54,7 @@ const Historia = (() => {
         },
         archivos: {
             titulo: "BLACK VEIL", imagen: "archivos", lugar: "ARCHIVO INTERNO · ACCESO RESTRINGIDO", personaje: "KLARK",
-            texto: "Klark encuentra documentos relacionados con BLACK VEIL, una operación de su pasado militar. Entre los archivos aparece una referencia a ZENITH, una red clandestina de poder.",
+            texto: "Klark encuentra documentos relacionados con BLACK VEIL, una operación de su pasado militar. Entre los archivos aparece una referencia a ZENITH, una red clandestina de poder. Reconoce una orden que firmó años atrás sin conocer sus consecuencias. Esta vez sabe que elegir no mirar también tiene un precio.",
             opciones: [
                 { texto: "Conservar los documentos como pruebas", cambios: { investigacion: 2, moralidad: 1 }, siguiente: "testigo" },
                 { texto: "Ocultar los documentos y negociar con Veyra", cambios: { corrupcion: 2, lealtad: 1 }, siguiente: "testigo" },
@@ -72,7 +72,7 @@ const Historia = (() => {
         },
         desenlace: {
             titulo: "Nadie es inocente", imagen: "desenlace", lugar: "TORRE VEYRA · EL ÚLTIMO INFORME", personaje: "ADRIÁN VEYRA",
-            texto: "—No podés borrar tu pasado, Klark —dice Veyra—. Pero todavía podés elegir quién contará esta historia. Afuera empieza a amanecer. Es hora de decidir qué hacer con lo que descubriste.",
+            texto: "—No podés borrar tu pasado, Klark —dice Veyra—. Yo te di trabajo cuando nadie más confiaba en vos. Pero todavía podés elegir quién contará esta historia. Afuera empieza a amanecer. Klark piensa en el empleado y en la orden que firmó años atrás. Es hora de decidir qué hacer con lo que descubrió.",
             opciones: [
                 { texto: "Denunciar a Veyra y entregar las pruebas", detalle: "La denuncia necesita documentos, un testigo protegido y una investigación sólida.", cambios: { investigacion: 1, moralidad: 1 }, siguiente: "final" },
                 { texto: "Aceptar el pacto de Veyra", detalle: "Veyra exige lealtad y una concesión: los documentos negociados o el control del testigo.", cambios: { corrupcion: 2, lealtad: 1 }, siguiente: "final" },

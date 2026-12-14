@@ -111,3 +111,7 @@ summary { cursor: pointer; font-size: 14px; color: #c2d0d9; }
 .recurso-individual { display:flex; align-items:center; gap:14px; margin:18px 0; padding:10px; border:1px solid var(--borde); background:#111e28; }
 .recurso-individual img { width: min(44%, 210px); height:auto; flex-shrink:0; }
 .recurso-individual figcaption { color:var(--muted); font-size:13px; line-height:1.5; }
+.animacion-credencial { animation: mostrar-credencial 2.8s ease-in-out infinite; }
+.animacion-usb { animation: insertar-usb 2.4s ease-in-out infinite; }
+@keyframes mostrar-credencial { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-7px) rotate(-3deg); } }
+@keyframes insertar-usb { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(12px); } }

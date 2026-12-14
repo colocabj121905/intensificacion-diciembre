@@ -4,6 +4,8 @@
 
 Esta es una copia de trabajo del proyecto del equipo para la entrega individual de diciembre. Incluye la revisión de las consecuencias, los recursos vectoriales, los archivos editables y el guion. La copia todavía debe contrastarse con la consigna original y las observaciones docentes. El juego publicado en el enlace de abajo corresponde a una publicación anterior y no refleja necesariamente los cambios de este repositorio.
 
+**Revisión de diciembre:** se incorporaron la credencial, documentación y USB entregados por Facundo (originales en `assets/recursos_facundo`), junto a una cámara nueva realizada con asistencia de IA. La credencial y el USB se animan mediante CSS en el juego; son animaciones web, no archivos FLA nuevos. Se agregó una consulta de pistas y las opciones finales sin condiciones suficientes quedan deshabilitadas. Las escenas principales siguen compartiendo parte del recorrido. Las pruebas con personas reales y la revisión de la consigna original siguen pendientes.
+
 ### Historia
 
 Klark, exmilitar y guardaespaldas, acepta proteger al empresario Adrián Veyra. Una amenaza y la denuncia de un empleado lo llevan a investigar BLACK VEIL, una operación vinculada a su pasado, y ZENITH, una red clandestina. El jugador decide qué hacer con las pruebas, con el testigo y con la propuesta de Veyra. Según lo que haya hecho durante la partida, puede revelar la verdad, convertirse en cómplice o abandonar el caso.

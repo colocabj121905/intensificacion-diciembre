@@ -313,20 +313,32 @@ function mostrarEscena() {
     mostrarInterlocutor(escena.personaje);
     narrativa.append(elemento("p", "relato", escena.texto));
     if (escena.contexto) narrativa.append(elemento("p", "contexto", escena.contexto));
-    // Recursos vectoriales de la entrega individual: acompañan escenas existentes.
+    // Los dibujos de Facundo representan objetos que aparecen durante la investigación.
     const recursosIndividuales = {
-        encargo: ["credencial-seguridad", "Credencial de acceso a la Torre Veyra"],
-        amenaza: ["memoria-cifrada", "Memoria cifrada para guardar información de la investigación"],
-        archivos: ["expediente-black-veil", "Expediente reservado de BLACK VEIL"]
+        encargo: ["credencial.png", "Credencial de acceso a la Torre Veyra", "credencial"],
+        amenaza: ["camara-seguridad.svg", "Cámara de seguridad de la torre", ""],
+        archivos: ["DOCUMENTACION.png", "Expediente reservado de BLACK VEIL", ""],
+        testigo: ["usb.png", "Memoria USB para conservar información", "usb"]
     };
     const recursoIndividual = !estado.final && recursosIndividuales[estado.escena];
     if (recursoIndividual) {
         const figura = elemento("figure", "recurso-individual");
         const imagen = elemento("img");
-        imagen.src = `img/recursos_v/${recursoIndividual[0]}.svg`;
+        imagen.src = `img/recursos_v/${recursoIndividual[0]}`;
         imagen.alt = recursoIndividual[1];
+        if (recursoIndividual[2]) imagen.classList.add(`animacion-${recursoIndividual[2]}`);
         figura.append(imagen, elemento("figcaption", "", recursoIndividual[1]));
         narrativa.append(figura);
+    }
+
+    if (!estado.final && ["archivos", "testigo", "desenlace"].includes(estado.escena)) {
+        const pruebas = Historia.pistas(estado);
+        const consulta = elemento("details", "consulta-expediente");
+        consulta.append(elemento("summary", "", "Examinar las pruebas reunidas"));
+        const lista = elemento("ul", "pistas");
+        (pruebas.length ? pruebas : ["Todavía no reuniste pruebas."]).forEach(pista => lista.append(elemento("li", "", pista)));
+        consulta.append(lista);
+        narrativa.append(consulta);
     }
 
     if (estado.final) {
@@ -349,8 +361,9 @@ function mostrarEscena() {
                 const disponible = indice === 0 ? condiciones.denuncia : condiciones.pacto;
                 const aviso = disponible
                     ? "Tus decisiones anteriores respaldan esta opción."
-                    : "Con las decisiones tomadas, esta opción no conseguirá el resultado buscado. Revisá las pruebas y el testigo en Variables.";
+                    : "No disponible por tus decisiones anteriores. Revisá las pruebas y el testigo en Variables.";
                 boton.append(elemento("small", "", aviso));
+                if (!disponible) boton.disabled = true;
             }
             opciones.append(boton);
         });
