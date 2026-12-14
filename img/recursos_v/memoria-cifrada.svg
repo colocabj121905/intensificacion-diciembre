@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+<title>Memoria cifrada</title><desc>Dispositivo USB con copia cifrada de los documentos</desc>
+<g id="fondo"><rect x="2" y="2" width="476" height="296" rx="14" fill="#101c26" stroke="#53616b" stroke-width="4"/><path d="M24 31H456" stroke="#f23b4b" stroke-width="5"/><path d="M24 274H456" stroke="#35434e" stroke-width="3"/></g>
+
+<g id="conector"><path d="M340 117 H397 V183 H340 Z" fill="#a7b7c0"/><path d="M377 128 H391 V142 H377 Z M377 158 H391 V172 H377 Z" fill="#52636c"/></g>
+<g id="memoria"><path d="M110 102 H333 Q349 102 349 118 V182 Q349 198 333 198 H110 Q92 198 92 180 V120 Q92 102 110 102 Z" fill="#374c59" stroke="#93a5af" stroke-width="4"/><path d="M108 113 H320 V187 H108 Z" fill="#172833"/><circle cx="130" cy="150" r="10" fill="#f23b4b"/><path d="M166 140 Q166 121 185 121 Q204 121 204 140 V148 M160 148 H210 V180 H160 Z" fill="none" stroke="#dbe5e8" stroke-width="6"/><circle cx="185" cy="162" r="4" fill="#f23b4b"/><path d="M232 134 H305 M232 150 H292 M232 166 H310" stroke="#758c97" stroke-width="5" stroke-linecap="round"/></g>
+<g id="rotulo"><text x="94" y="63" font-family="Arial" font-size="16" letter-spacing="3" fill="#c6d1d8">COPIA CIFRADA  /  BLACK VEIL</text></g>
+</svg>

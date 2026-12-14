@@ -1,0 +1,15 @@
+V · DISEÑO Y VECTORIZACIÓN DIGITAL
+Proyecto: No One Is Innocent
+
+Recursos nuevos
+1. Expediente BLACK VEIL: elemento protagonista de la investigación. Aparece en la escena BLACK VEIL.
+2. Credencial de seguridad: complemento gráfico. Aparece en Un pedido del CEO.
+3. Memoria cifrada: complemento gráfico. Aparece en La amenaza como representación de la información que Klark puede reunir; no modifica la historia ni supone que ya tiene una copia.
+
+Fuentes: esta carpeta contiene los tres archivos .ai editables, abiertos y guardados en Illustrator con capas nombradas para los componentes. img/recursos_v contiene los SVG empleados en el juego. En ambos formatos podés modificar formas, trazados, puntos de ancla, curvas y colores. Las exportaciones PNG se encuentran junto a estas instrucciones.
+
+Referencia inicial: boceto-referencia.svg es una propuesta digital esquemática para mostrar el proceso, no un dibujo a mano. Fue generado junto con los recursos, no es evidencia de una etapa anterior realizada por el estudiante.
+
+Para la defensa: una imagen de mapa de bits se construye con píxeles y puede perder nitidez al ampliarse. Un vector usa formas y trazados definidos matemáticamente y se puede escalar sin perder nitidez en sus bordes. Abrí un SVG o AI, seleccioná una forma con Selección directa, mové un punto de ancla o cambiá el color, y explicá el uso de capas.
+
+Autoría: los diseños SVG y su integración fueron generados con ayuda de IA a partir del repositorio. Declarar esa asistencia y especificar cualquier modificación personal que se realice. No afirmar que fueron hechos manualmente en Illustrator si no se realizó ese trabajo.

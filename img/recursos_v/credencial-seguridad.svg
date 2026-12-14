@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+<title>Credencial de seguridad</title><desc>Pase de acceso de seguridad a Torre Veyra</desc>
+<g id="fondo"><rect x="2" y="2" width="476" height="296" rx="14" fill="#101c26" stroke="#53616b" stroke-width="4"/><path d="M24 31H456" stroke="#f23b4b" stroke-width="5"/><path d="M24 274H456" stroke="#35434e" stroke-width="3"/></g>
+
+<g id="tarjeta"><rect x="103" y="57" width="274" height="195" rx="12" fill="#d5e0e3"/><path d="M103 69 Q103 57 115 57 H365 Q377 57 377 69 V98 H103 Z" fill="#b53242"/><rect x="121" y="115" width="78" height="97" rx="4" fill="#304653"/><circle cx="160" cy="145" r="17" fill="#a8bbc2"/><path d="M133 201 Q134 169 160 169 Q186 169 187 201 Z" fill="#a8bbc2"/><path d="M220 124 H349 M220 144 H331 M220 165 H342 M220 186 H304" stroke="#71848c" stroke-width="6" stroke-linecap="round"/><path d="M121 227 H359" stroke="#9eaeb4" stroke-width="3"/></g>
+<g id="marca"><text x="122" y="84" font-family="Arial" font-size="13" font-weight="bold" letter-spacing="1" fill="#fff">TORRE VEYRA  /  SEGURIDAD</text><text x="220" y="211" font-family="Arial" font-size="15" font-weight="bold" fill="#b53242">ACCESO INTERNO</text></g>
+</svg>

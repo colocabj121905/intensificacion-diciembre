@@ -1,0 +1,36 @@
+MINI PÓDCAST · NO ONE IS INNOCENT
+Escaleta y guion individual · duración prevista: entre 4 y 6 minutos
+
+Antes de grabar: abrí esta copia del juego en el navegador. Prepará la escena «Un pedido del CEO» y probá el micrófono. La duración final depende del ritmo y de la demostración: usá un cronómetro y ajustá las pausas para terminar entre 4 y 6 minutos.
+
+ESCALETA
+00:00–00:25 · INICIO · Título y presentación del tema. Escena OBS: Inicio.
+00:25–01:20 · HISTORIA · Klark, Veyra, BLACK VEIL y el conflicto central. Escena: Presentación y demostración.
+01:20–02:10 · RECURSOS · Escenarios, personajes, sonido, animaciones y nuevos gráficos.
+02:10–03:30 · DEMOSTRACIÓN · Mostrar la primera decisión, elegir una opción y señalar la consecuencia y las variables.
+03:30–04:25 · DECISIONES Y FINALES · Explicar cómo se combinan elecciones, pistas y variables, sin mostrar finales como si una sola elección los garantizara.
+04:25–05:00 · CIERRE · Reflexión y despedida. Escena OBS: Cierre.
+
+GUION ORIENTATIVO
+[Inicio. Mostrar la placa de inicio.]
+Hola. En este mini pódcast voy a presentar No One Is Innocent, una aventura gráfica en la que investigamos una amenaza dentro de una empresa y tomamos decisiones que dejan consecuencias. Voy a contar de qué trata, mostrar algunos recursos multimedia y jugar una escena para explicar cómo funcionan las elecciones.
+
+[Cambiar a Presentación y demostración. Mostrar el menú o el inicio del juego.]
+El protagonista es Klark, un exmilitar y guardaespaldas que acepta proteger al empresario Adrián Veyra. A medida que avanza, aparece una amenaza y Klark encuentra conexiones con BLACK VEIL, una operación de su pasado. También descubre referencias a ZENITH, una red clandestina de poder. El conflicto es decidir en quién confiar, qué hacer con la información y hasta dónde está dispuesto a obedecer.
+
+El proyecto combina texto, imágenes de personajes y escenarios, secuencias animadas, sonido y un tráiler disponible en créditos. La interfaz permite elegir opciones y consultar una ficha con las variables y el registro de decisiones. El progreso se guarda en el navegador, así que se puede continuar una partida en el mismo dispositivo.
+
+Para la parte de vectorización se agregaron tres recursos relacionados con el caso. La credencial representa el acceso a Torre Veyra; la memoria cifrada remite al resguardo de información; y el expediente representa los documentos de BLACK VEIL. Los SVG están hechos con formas y trazados editables y se incorporaron a distintas escenas. [Si modificaste algo personalmente, explicar aquí exactamente qué cambiaste.]
+
+[Mostrar «Un pedido del CEO». Leer las opciones con calma.]
+En esta escena, Veyra le pide a Klark que investigue a un empleado que podría estar filtrando información. Podemos revisar el informe personalmente, delegar la investigación o confrontar al empleado. Voy a elegir revisar el informe personalmente. [Hacer clic y esperar la pantalla siguiente.] La consecuencia informa que aparece una hora que no coincide con el registro de seguridad. Si abrimos la ficha, podemos ver que esa elección suma investigación y moralidad. Estas variables son parte de la forma en que el juego registra nuestra conducta.
+
+[Abrir Variables y volver a la escena. Mostrar brevemente la interfaz.]
+Las decisiones no solo suman puntos: también dejan hechos concretos. Por ejemplo, más adelante importa qué pasa con los documentos y con el testigo. El juego tiene seis decisiones principales, con tres opciones cada una, y tres finales posibles. Para que se alcance el final de la denuncia hacen falta documentos o un respaldo, un testigo protegido y determinadas condiciones en las variables. Para el pacto también hacen falta condiciones específicas. Si no se cumplen las condiciones correspondientes, el resultado es el final del silencio. Por eso elegir una opción al final no garantiza por sí sola el desenlace deseado.
+
+Me parece interesante que el jugador tenga que evaluar las consecuencias durante toda la investigación. No se trata solamente de descubrir un secreto: Klark también debe asumir qué hizo con la información y con las personas involucradas. Al mostrar la ficha y las consecuencias, el juego hace visibles las huellas de cada decisión.
+
+[Cambiar a Cierre.]
+Este fue un recorrido breve por No One Is Innocent. Mostré el conflicto, algunos recursos gráficos y una escena con sus opciones y consecuencias. Gracias por escuchar.
+
+Nota: ensayá el texto junto con la demostración y las pausas; si termina antes de 4 minutos, mostrálos con más calma y explicá otra decisión real del juego. Si supera 6 minutos, acortá la explicación sin quitar la demostración.

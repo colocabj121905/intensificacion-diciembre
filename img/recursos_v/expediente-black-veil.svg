@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+<title>Expediente BLACK VEIL</title><desc>Carpeta de documentos confidenciales de la operación BLACK VEIL</desc>
+<g id="fondo"><rect x="2" y="2" width="476" height="296" rx="14" fill="#101c26" stroke="#53616b" stroke-width="4"/><path d="M24 31H456" stroke="#f23b4b" stroke-width="5"/><path d="M24 274H456" stroke="#35434e" stroke-width="3"/></g>
+
+<g id="carpeta"><path d="M71 83 Q71 71 84 71 H187 L204 87 H397 Q410 87 410 101 V238 Q410 248 397 248 H84 Q71 248 71 236 Z" fill="#d6c8a7" stroke="#8c8069" stroke-width="5"/><path d="M71 111 H410 V237 Q410 248 397 248 H84 Q71 248 71 236 Z" fill="#b5a786"/><path d="M91 127 H389 V228 H91 Z" fill="#e8dfcb"/></g>
+<g id="contenido"><path d="M113 151 H284 M113 169 H258 M113 187 H270 M113 205 H218" stroke="#8a897d" stroke-width="5" stroke-linecap="round"/><rect x="281" y="154" width="95" height="43" rx="3" fill="none" stroke="#b52f3d" stroke-width="4" transform="rotate(-9 328 175)"/><text x="293" y="182" font-family="Arial" font-size="12" font-weight="bold" fill="#b52f3d" transform="rotate(-9 328 175)">RESERVADO</text><text x="93" y="62" font-family="Arial" font-size="16" letter-spacing="3" fill="#c6d1d8">BLACK VEIL  /  ARCHIVO 07</text></g>
+</svg>

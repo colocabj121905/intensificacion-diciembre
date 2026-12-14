@@ -1,0 +1,9 @@
+ENTREGA INDIVIDUAL · V Y S
+
+Esta carpeta contiene una copia del proyecto del equipo, con tres recursos vectoriales nuevos integrados y material de preparación del mini pódcast. El repositorio original no fue modificado.
+
+Abrí index.html con un servidor local (por ejemplo Live Server) y probá las escenas Un pedido del CEO, La amenaza y BLACK VEIL. En entrega_individual/V_vectorizacion están las instrucciones, la referencia y las exportaciones; los SVG editables están en img/recursos_v. En entrega_individual/S_podcast están la escaleta, el guion, las placas y las instrucciones de OBS.
+
+Pendiente antes de entregar: revisar los AI en Illustrator, efectuar una edición personal y registrar el proceso; realizar con el docente la prueba del pódcast, grabarla, capturar la configuración real de OBS e copiar la grabación como multimedia/mini-podcast.mp4 para habilitar el reproductor en Créditos. Revisar el juego completo y las correcciones docentes, como exige el trabajo obligatorio. No se ha grabado una transmisión ni se ha verificado la aprobación del docente.
+
+Declaración: esta copia, sus gráficos y el material del pódcast fueron preparados con asistencia de IA a partir del repositorio indicado. Agregar las modificaciones y aportes personales realmente realizados.
