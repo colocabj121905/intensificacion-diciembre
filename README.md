@@ -1,5 +1,15 @@
 # No One Is Innocent · Sprint 5
 
+## Intensificación de diciembre
+
+Esta es una copia de trabajo del proyecto del equipo para la entrega individual de diciembre. Incluye la revisión de las consecuencias, los recursos vectoriales, los archivos editables y el guion. La copia todavía debe contrastarse con la consigna original y las observaciones docentes. El juego publicado en el enlace de abajo corresponde a una publicación anterior y no refleja necesariamente los cambios de este repositorio.
+
+### Historia
+
+Klark, exmilitar y guardaespaldas, acepta proteger al empresario Adrián Veyra. Una amenaza y la denuncia de un empleado lo llevan a investigar BLACK VEIL, una operación vinculada a su pasado, y ZENITH, una red clandestina. El jugador decide qué hacer con las pruebas, con el testigo y con la propuesta de Veyra. Según lo que haya hecho durante la partida, puede revelar la verdad, convertirse en cómplice o abandonar el caso.
+
+La guía de defensa está en [GUIA_DEFENSA_FACUNDO.md](GUIA_DEFENSA_FACUNDO.md). El registro de playtesting anterior es una simulación, no una prueba con personas reales; para registrar sesiones reales se incluye [PRUEBA_CON_PERSONAS.md](PRUEBA_CON_PERSONAS.md).
+
 Aventura gráfica de Klark, Adrián Veyra, BLACK VEIL y ZENITH. Versión final jugable con seis decisiones, 729 combinaciones y tres finales. Revisión del 18 de noviembre de 2026.
 
 ## Jugar
