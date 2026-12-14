@@ -9,7 +9,26 @@
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
+    <section id="acceso" class="acceso" aria-labelledby="titulo-acceso" hidden>
+        <form id="form-acceso" class="acceso-panel">
+            <h1 id="titulo-acceso">Iniciar sesión</h1>
+            <p>Creá un usuario para guardar tu partida en este navegador.</p>
+            <label for="usuario">Usuario</label>
+            <input id="usuario" name="usuario" autocomplete="username" minlength="3" maxlength="24" required>
+            <label for="clave">Contraseña</label>
+            <input id="clave" name="clave" type="password" autocomplete="current-password" minlength="4" maxlength="100" required>
+            <p class="acceso-nota">Cuenta local de prueba: usá una contraseña que no uses en otras cuentas. No se sincroniza entre dispositivos.</p>
+            <p id="mensaje-acceso" role="alert"></p>
+            <button id="enviar-acceso" type="submit">Ingresar</button>
+            <button id="alternar-acceso" type="button">Crear usuario</button>
+        </form>
+    </section>
     <main id="juego" aria-label="No One Is Innocent">
+        <div id="sesion" class="sesion" hidden>
+            <span id="saludo"></span>
+            <span id="partidas-completadas"></span>
+            <button id="cerrar-sesion" type="button">Cerrar sesión</button>
+        </div>
         <header id="cabecera" hidden>
             <a class="marca" href="#" id="marca" aria-label="Volver al menú">NO ONE <span>IS INNOCENT</span></a>
             <nav aria-label="Controles de partida">
@@ -39,6 +58,7 @@
     </main>
     <script src="js/historia.js"></script>
     <script src="js/guardado.js"></script>
+    <script src="js/usuarios.js"></script>
     <script src="js/juego.js"></script>
 </body>
 </html>

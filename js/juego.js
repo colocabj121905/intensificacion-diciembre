@@ -2,21 +2,18 @@
 
 // Pantalla del juego: funciones síncronas para menús, decisiones y guardado.
 // HTML y SVG muestran las imágenes sin cargadores programados.
-const CLAVE_PARTIDA = "no-one-is-innocent-partida-v1";
 let estado = null;
 let avisoGuardado = "";
-try {
-    const guardado = localStorage.getItem(CLAVE_PARTIDA);
-    if (guardado) {
-        estado = Guardado.restaurar(guardado);
-        if (!estado) avisoGuardado = "La partida guardada no es compatible. Podés empezar una nueva.";
-    }
-} catch { avisoGuardado = "El progreso se conserva mientras esta pestaña siga abierta."; }
-function guardarPartida() {
+function actualizarSesion(usuario) {
+    document.getElementById("saludo").textContent = `¡Hola, ${usuario.nombre}!`;
+    document.getElementById("partidas-completadas").textContent = `Partidas completadas: ${usuario.completadas || 0}`;
+}
+function guardarPartida(completada = false) {
     try {
-        localStorage.setItem(CLAVE_PARTIDA, Guardado.serializar(estado));
+        const usuario = Usuarios.guardar(Guardado.serializar(estado), completada);
+        actualizarSesion(usuario);
         avisoGuardado = "Progreso guardado en este navegador.";
-    } catch { avisoGuardado = "El progreso se conserva mientras esta pestaña siga abierta."; }
+    } catch { avisoGuardado = "No se pudo guardar. El progreso solo se conserva mientras esta pestaña siga abierta."; }
     document.getElementById("estado-guardado").textContent = avisoGuardado;
 }
 let vistaActual = "inicio";
@@ -379,7 +376,7 @@ function elegirOpcion(indice, escenaEsperada) {
     const nuevoEstado = Historia.elegirOpcion(estado, indice, escenaEsperada);
     if (nuevoEstado === estado) return;
     estado = nuevoEstado;
-    guardarPartida();
+    guardarPartida(Boolean(nuevoEstado.final));
     // Las secuencias acompañan el avance sin modificar las decisiones guardadas.
     if (escenaEsperada === "empleado" && estado.escena === "archivos") mostrarSecuencia("veyra");
     else if (escenaEsperada === "testigo" && estado.escena === "desenlace") mostrarSecuencia("klark");
@@ -504,6 +501,7 @@ document.getElementById("movimiento").addEventListener("click", () => {
     }
 });
 document.addEventListener("keydown", evento => {
+    if (!acceso.hidden || evento.target.closest("input, textarea, select, [contenteditable='true']")) return;
     if (evento.repeat || evento.ctrlKey || evento.altKey || evento.metaKey) return;
     if (evento.key === "Escape" && vistaActual !== "inicio") {
         evento.preventDefault();
@@ -516,5 +514,55 @@ document.addEventListener("keydown", evento => {
 });
 window.addEventListener("resize", () => dibujarImagen(imagenActual));
 
-// Los scripts están al final del HTML: la página ya existe cuando se ejecuta.
-volverAlInicio();
+const acceso = document.getElementById("acceso");
+const juego = document.getElementById("juego");
+const formAcceso = document.getElementById("form-acceso");
+const mensajeAcceso = document.getElementById("mensaje-acceso");
+let registrando = false;
+function mostrarAcceso() {
+    estado = null;
+    juego.hidden = true;
+    acceso.hidden = false;
+    document.getElementById("sesion").hidden = true;
+    document.getElementById("clave").value = "";
+    document.getElementById("usuario").focus();
+}
+function iniciarSesion(usuario) {
+    estado = usuario.partida ? Guardado.restaurar(usuario.partida) : null;
+    avisoGuardado = usuario.partida && !estado ? "La partida guardada no es compatible. Podés empezar una nueva." : "";
+    actualizarSesion(usuario);
+    acceso.hidden = true;
+    juego.hidden = false;
+    document.getElementById("sesion").hidden = false;
+    document.getElementById("clave").value = "";
+    volverAlInicio();
+}
+document.getElementById("alternar-acceso").addEventListener("click", () => {
+    registrando = !registrando;
+    document.getElementById("titulo-acceso").textContent = registrando ? "Crear usuario" : "Iniciar sesión";
+    document.getElementById("enviar-acceso").textContent = registrando ? "Registrarme" : "Ingresar";
+    document.getElementById("alternar-acceso").textContent = registrando ? "Ya tengo usuario" : "Crear usuario";
+    document.getElementById("clave").autocomplete = registrando ? "new-password" : "current-password";
+    mensajeAcceso.textContent = "";
+});
+formAcceso.addEventListener("submit", async evento => {
+    evento.preventDefault();
+    const boton = document.getElementById("enviar-acceso");
+    boton.disabled = true;
+    mensajeAcceso.textContent = "";
+    try {
+        const nombre = document.getElementById("usuario").value;
+        const clave = document.getElementById("clave").value;
+        iniciarSesion(await (registrando ? Usuarios.registrar(nombre, clave) : Usuarios.ingresar(nombre, clave)));
+    } catch (error) { mensajeAcceso.textContent = error.message || "No se pudo acceder. Revisá el almacenamiento del navegador."; }
+    finally { boton.disabled = false; }
+});
+document.getElementById("cerrar-sesion").addEventListener("click", () => {
+    try { Usuarios.salir(); mensajeAcceso.textContent = ""; mostrarAcceso(); }
+    catch { mensajeAcceso.textContent = "No se pudo cerrar la sesión."; }
+});
+try {
+    const usuario = Usuarios.actual();
+    if (usuario) iniciarSesion(usuario);
+    else mostrarAcceso();
+} catch { mostrarAcceso(); mensajeAcceso.textContent = "No se pudo acceder al almacenamiento del navegador."; }

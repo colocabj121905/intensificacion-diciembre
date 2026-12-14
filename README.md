@@ -13,6 +13,10 @@ Aventura gráfica de Klark, Adrián Veyra, BLACK VEIL y ZENITH. Versión final j
 
 **[Abrir el juego online](https://colocabj121905.github.io/intensificacion-diciembre/)**
 
+Al entrar, elegí **Crear usuario** para registrarte o ingresá con un usuario ya creado. La sesión se mantiene al recargar. El saludo muestra el nombre y la cantidad de partidas terminadas. Cada usuario tiene su propia partida guardada.
+
+Las cuentas, la sesión, los progresos y el contador se guardan en el almacenamiento local de ese navegador. No se sincronizan entre dispositivos, pueden borrarse al eliminar los datos del navegador y no son un sistema de cuentas en línea. Usá una contraseña de prueba distinta a las de otras cuentas. Las partidas anteriores a la incorporación de usuarios no se asignan automáticamente.
+
 Abrí la carpeta en Visual Studio Code y ejecutá `index.html` con **Go Live**. No se instalan paquetes. Conservá juntas las carpetas `css`, `js`, `img` y `multimedia`. Todo el JavaScript de la aplicación está dentro de `js/` y no utiliza programación asincrónica.
 
 El progreso se guarda automáticamente en este navegador y se recupera con **Continuar partida**, incluso después de recargar. **Nueva partida** reemplaza ese progreso. Si el navegador bloquea el almacenamiento, la partida sigue funcionando en la pestaña abierta.
