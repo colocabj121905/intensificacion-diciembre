@@ -2,7 +2,7 @@
 
 ## Intensificación de diciembre
 
-Esta es una copia de trabajo del proyecto del equipo para la entrega individual de diciembre. Incluye la revisión de las consecuencias, los recursos vectoriales, los archivos editables y el guion. La copia todavía debe contrastarse con la consigna original y las observaciones docentes. El juego publicado en el enlace de abajo corresponde a una publicación anterior y no refleja necesariamente los cambios de este repositorio.
+Esta es una copia de trabajo del proyecto del equipo para la entrega individual de diciembre. Incluye la revisión de las consecuencias, los recursos vectoriales, los archivos editables y el guion. La copia todavía debe contrastarse con la consigna original y las observaciones docentes.
 
 **Revisión de diciembre:** se incorporaron la credencial, documentación y USB entregados por Facundo (originales en `assets/recursos_facundo`), junto a una cámara nueva realizada con asistencia de IA. La credencial y el USB se animan mediante CSS en el juego; son animaciones web, no archivos FLA nuevos. Se agregó una consulta de pistas y las opciones finales sin condiciones suficientes quedan deshabilitadas. Las escenas principales siguen compartiendo parte del recorrido. Las pruebas con personas reales y la revisión de la consigna original siguen pendientes.
 
@@ -16,7 +16,7 @@ Aventura gráfica de Klark, Adrián Veyra, BLACK VEIL y ZENITH. Versión final j
 
 ## Jugar
 
-**[Abrir el juego online](https://supersonicthiago.github.io/no-one-is-innocent/)**
+**[Abrir el juego online](https://colocabj121905.github.io/intensificacion-diciembre/)**
 
 Abrí la carpeta en Visual Studio Code y ejecutá `index.html` con **Go Live**. No se instalan paquetes. Conservá juntas las carpetas `css`, `js`, `img` y `multimedia`. Todo el JavaScript de la aplicación está dentro de `js/` y no utiliza programación asincrónica.
 
@@ -59,4 +59,4 @@ Para proponer un cambio, editá los archivos correspondientes y ejecutá `node -
 
 Thiago Maya: código, decisiones e integración de las animaciones. Santiago Olive: diseños y creación de los últimos archivos .fla. [Facundo Felipe (@colocabj121905)](https://github.com/colocabj121905): archivos, GitHub y preparación del registro de playtesting simulado. Aportes informados por el usuario; esta revisión incluye trabajo asistido por Codex.
 
-La publicación usa una copia sincronizada en la cuenta supersonicthiago porque la cuenta colaboradora no puede activar Pages en el repositorio de Santiago. El repositorio principal y los commits del equipo siguen en santiagoolive-maker/no-one-is-innocent.
+El proyecto original del equipo está en santiagoolive-maker/no-one-is-innocent. Esta copia de intensificación se publica desde el repositorio de Facundo.
