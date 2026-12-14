@@ -1,7 +1,7 @@
 V · DISEÑO Y VECTORIZACIÓN DIGITAL
 Proyecto: No One Is Innocent
 
-En assets/recursos_facundo están los tres originales entregados por Facundo: credencial.ai, DOCUMENTACION.ai y usb.ai. Sus imágenes exportadas se muestran en el juego. Se agregó camara-seguridad.ai, creada con asistencia de IA a partir de un dibujo vectorial sencillo, junto a su SVG en img/recursos_v.
+En assets/recursos_facundo están los tres originales entregados por Facundo: credencial.ai, DOCUMENTACION.ai y usb.ai. Los PNG de esta carpeta son los incluidos en el ZIP entregado por Facundo; las copias empleadas por el juego están en img/recursos_v. Se agregó camara-seguridad.ai, creada con asistencia de IA a partir de un dibujo vectorial sencillo, junto a su SVG en img/recursos_v.
 
 La credencial se mueve en la escena del encargo y la memoria USB en la del testigo mediante animaciones CSS del juego. El botón Animación permite desactivarlas. Estas animaciones web no son nuevos archivos FLA ni deben presentarse como exportaciones de Adobe Animate.
 
